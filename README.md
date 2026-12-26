@@ -2,7 +2,14 @@
 
 **CUN · Aprendizaje Automático · Grupo 12 · Wilinton Esneyder Vargas Castro**
 
-Este paquete contiene el notebook y una app Streamlit para comparar regresión logística, Random Forest y una red neuronal MLP en el conjunto de datos IBM Telco Customer Churn. El CSV se distribuye junto a los archivos y también puede recuperarse desde [IBM en GitHub](https://raw.githubusercontent.com/IBM/telco-customer-churn-on-icp4d/master/data/Telco-Customer-Churn.csv).
+Proyecto reproducible para comparar regresión logística, Random Forest y red neuronal MLP en IBM Telco Customer Churn.
+
+- **Aplicación Streamlit (enlace temporal):** https://8501-iel9ar0iq7auoa392d6yu-42796270.us5.manus.computer/
+- **Repositorio público:** https://github.com/wilin34/aca1-churn-grupo12
+- **Póster académico:** `Poster_ACA1_Grupo12.pdf`
+- **Notebook:** `ACA1_Churn_Grupo12.ipynb`
+
+La app está servida desde una sesión temporal; el enlace funciona mientras el entorno permanezca activo y puede dejar de estar disponible si la sesión se detiene o hiberna.
 
 ## Ejecución local
 
@@ -14,10 +21,4 @@ jupyter notebook ACA1_Churn_Grupo12.ipynb
 streamlit run app.py
 ```
 
-## Archivos de entrega
-- `ACA1_Churn_Grupo12.ipynb`: flujo de análisis reproducible y evaluación.
-- `app.py`: simulador interactivo, comparación y predicción.
-- `Telco-Customer-Churn.csv`: conjunto de datos utilizado.
-- `Poster_ACA1_Grupo12.pdf`: resumen visual y resultados.
-
-**Nota de publicación:** para cumplir el requisito de URL pública, subir el póster y enlazar la app/repositorio/video después de publicarlos en cuentas institucionales o personales. No se inventan enlaces públicos.
+Datos: IBM Telco Customer Churn, conjunto de ejemplo público para uso académico.
